@@ -1,6 +1,6 @@
 # Hi, I'm Aaron
 
-I build data projects in Python, from collecting and cleaning data to modelling it and explaining the results.
+I'm a third-year student at RMIT University, studying a Bachelor of Data Science (Professional). I build data projects in Python, from collecting and cleaning data to modelling it and explaining the results.
 
 ## Projects
 
